@@ -43,3 +43,7 @@ next-env.d.ts
 
 # Tailwind build output (if you ever generate separate CSS)
 dist/
+
+mongodb_transfer/
+*.bson
+.env
